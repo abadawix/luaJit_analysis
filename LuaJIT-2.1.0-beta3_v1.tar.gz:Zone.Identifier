@@ -1,0 +1,3 @@
+[ZoneTransfer]
+ZoneId=3
+HostUrl=https://azurelinuxsrcstorage.blob.core.windows.net/sources/core/LuaJIT-2.1.0-beta3_v1.tar.gz
